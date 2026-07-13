@@ -1,0 +1,27 @@
+name: admin_app
+description: "A new Flutter project for Admin Dashboard."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^9.0.0
+  get_it: ^7.6.0
+  provider: ^6.1.1
+  dio: ^5.4.0
+  path_provider: ^2.1.1
+  excel: ^4.0.6
+  universal_html: ^2.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
